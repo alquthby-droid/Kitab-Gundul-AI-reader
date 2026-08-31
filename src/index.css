@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-arabic: 'Amiri', 'Scheherazade New', serif;
+    --font-arabic-quran: 'Amiri Quran', 'Amiri', serif;
+    --color-primary-teal: #1a3a34;
+    --color-dark-teal: #112a25;
+    --color-gold: #c5a059;
+    --color-gold-dark: #b08e4a;
+    --color-bg-parchment: #fdfbf7;
+    --color-border-sand: #e8e2d6;
+  }
+}
+
+.font-arabic {
+  font-family: 'Amiri', 'Scheherazade New', serif;
+}
+
+.font-arabic-quran {
+  font-family: 'Amiri Quran', 'Amiri', serif;
+}
+
+.font-scheherazade {
+  font-family: 'Scheherazade New', serif;
+}
+
+/* Custom scrollbar for kitab reader */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(197, 160, 89, 0.4);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(197, 160, 89, 0.7);
+}
+
+/* RTL line heights for Arabic clarity */
+[dir="rtl"] {
+  line-height: 2.2;
+}
+
+.kitab-kuning-paper {
+  background-color: #fdfbf7;
+  background-image: radial-gradient(#ece4d4 0.75px, transparent 0.75px), radial-gradient(#ece4d4 0.75px, #fdfbf7 0.75px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.kitab-cream-paper {
+  background-color: #f7f3eb;
+  background-image: radial-gradient(#e5dec9 0.75px, transparent 0.75px), radial-gradient(#e5dec9 0.75px, #f7f3eb 0.75px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.kitab-dark-paper {
+  background-color: #0f1c19;
+  background-image: radial-gradient(#182d28 0.85px, transparent 0.85px), radial-gradient(#182d28 0.85px, #0f1c19 0.85px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+

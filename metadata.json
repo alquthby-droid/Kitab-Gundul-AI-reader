@@ -1,0 +1,6 @@
+{
+  "name": "Kitab Gundul AI Reader - Nahwu, Shorof, Mantiq & Balaghah",
+  "description": "Aplikasi pembaca kitab gundul interaktif dengan analisis otomatis kaedah ilmu nahwu, shorof, mantiq, balaghah, terjemahan per kata, dan tanya jawab santri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
