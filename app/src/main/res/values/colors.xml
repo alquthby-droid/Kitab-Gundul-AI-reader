@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal_primary">#1A3A34</color>
+    <color name="teal_dark">#112A25</color>
+    <color name="gold_primary">#C5A059</color>
+    <color name="gold_dark">#B08E4A</color>
+    <color name="parchment_bg">#FDFBF7</color>
+    <color name="sand_border">#E8E2D6</color>
+</resources>
